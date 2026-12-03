@@ -20,6 +20,10 @@ genrule {
 
 cc_library_headers {
     name: "libstdc++_hdrs",
+    vendor_available: true,
+    ramdisk_available: true,
+    vendor_ramdisk_available: true,
+    recovery_available: true,
     export_include_dirs: ["include"],
     // new doesn't end in .h so it's not picked up by soong automatically
     extra_export_include_dirs_deps: ["include/new"],
